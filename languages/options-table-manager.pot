@@ -1,0 +1,131 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Options Table Manager 1.0.0\n"
+"Report-Msgid-Bugs-To: https://apgyorfi.dev\n"
+"POT-Creation-Date: 2026-04-25 18:20+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: ChatGPT\n"
+"X-Domain: options-table-manager\n"
+
+msgid "Options Table Manager"
+msgstr ""
+
+msgid "You do not have permission to access this page."
+msgstr ""
+
+msgid "Invalid request."
+msgstr ""
+
+msgid "Changes saved."
+msgstr ""
+
+msgid "Option added."
+msgstr ""
+
+msgid "Option deleted."
+msgstr ""
+
+msgid "This option already exists."
+msgstr ""
+
+msgid "Option name cannot be empty."
+msgstr ""
+
+msgid "Done."
+msgstr ""
+
+msgid "Warning: only modify options you fully understand. Wrong changes can easily break or crash the website."
+msgstr ""
+
+msgid "Search option name or value..."
+msgstr ""
+
+msgid "Show"
+msgstr ""
+
+msgid "All"
+msgstr ""
+
+msgid "rows"
+msgstr ""
+
+msgid "Search"
+msgstr ""
+
+msgid "Clear"
+msgstr ""
+
+msgid "Showing all rows can be slow on large sites."
+msgstr ""
+
+msgid "Add new option"
+msgstr ""
+
+msgid "Add this option?"
+msgstr ""
+
+msgid "Option name"
+msgstr ""
+
+msgid "Option value"
+msgstr ""
+
+msgid "Add option"
+msgstr ""
+
+msgid "ID"
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "Value"
+msgstr ""
+
+msgid "Actions"
+msgstr ""
+
+msgid "No options found."
+msgstr ""
+
+msgid "Save"
+msgstr ""
+
+msgid "Delete this option? This cannot be undone."
+msgstr ""
+
+msgid "Delete"
+msgstr ""
+
+msgid "First"
+msgstr ""
+
+msgid "Previous"
+msgstr ""
+
+msgid "Page %1$d of %2$d"
+msgstr ""
+
+msgid "Next"
+msgstr ""
+
+msgid "Last"
+msgstr ""
+
+msgid "Are you sure? This operation modifies the WordPress options table and can break the website."
+msgstr ""
+
+msgid "Save this option change?"
+msgstr ""
+
+msgid "Saving..."
+msgstr ""
+
+msgid "Saved."
+msgstr ""
+
+msgid "Saving failed."
+msgstr ""
+

@@ -1,0 +1,135 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Options Table Manager 1.0.0\n"
+"Report-Msgid-Bugs-To: https://apgyorfi.dev\n"
+"POT-Creation-Date: 2026-04-25 18:20+0000\n"
+"PO-Revision-Date: 2026-04-25 18:20+0000\n"
+"Last-Translator: Györfi Péter <https://apgyorfi.dev>\n"
+"Language-Team: Hungarian\n"
+"Language: hu_HU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: ChatGPT\n"
+"X-Domain: options-table-manager\n"
+
+msgid "Options Table Manager"
+msgstr "Options tábla kezelő"
+
+msgid "You do not have permission to access this page."
+msgstr "Nincs jogosultságod az oldal eléréséhez."
+
+msgid "Invalid request."
+msgstr "Érvénytelen kérés."
+
+msgid "Changes saved."
+msgstr "Módosítások elmentve."
+
+msgid "Option added."
+msgstr "Option hozzáadva."
+
+msgid "Option deleted."
+msgstr "Option törölve."
+
+msgid "This option already exists."
+msgstr "Ez az option már létezik."
+
+msgid "Option name cannot be empty."
+msgstr "Az option név nem lehet üres."
+
+msgid "Done."
+msgstr "Kész."
+
+msgid "Warning: only modify options you fully understand. Wrong changes can easily break or crash the website."
+msgstr "Figyelmeztetés: csak azt módosítsd, amiben teljesen biztos vagy. Hibás módosítások könnyen a weboldal összeomlását okozhatják."
+
+msgid "Search option name or value..."
+msgstr "Keresés option névben vagy értékben..."
+
+msgid "Show"
+msgstr "Megjelenítés"
+
+msgid "All"
+msgstr "Összes"
+
+msgid "rows"
+msgstr "sor"
+
+msgid "Search"
+msgstr "Keresés"
+
+msgid "Clear"
+msgstr "Törlés"
+
+msgid "Showing all rows can be slow on large sites."
+msgstr "Az összes sor megjelenítése nagy weboldalon lassú lehet."
+
+msgid "Add new option"
+msgstr "Új option hozzáadása"
+
+msgid "Add this option?"
+msgstr "Biztosan hozzáadod ezt az optiont?"
+
+msgid "Option name"
+msgstr "Option név"
+
+msgid "Option value"
+msgstr "Option érték"
+
+msgid "Add option"
+msgstr "Option hozzáadása"
+
+msgid "ID"
+msgstr "ID"
+
+msgid "Name"
+msgstr "Név"
+
+msgid "Value"
+msgstr "Érték"
+
+msgid "Actions"
+msgstr "Műveletek"
+
+msgid "No options found."
+msgstr "Nem található option."
+
+msgid "Save"
+msgstr "Mentés"
+
+msgid "Delete this option? This cannot be undone."
+msgstr "Biztosan törlöd ezt az optiont? Ez nem vonható vissza."
+
+msgid "Delete"
+msgstr "Törlés"
+
+msgid "First"
+msgstr "Első"
+
+msgid "Previous"
+msgstr "Előző"
+
+msgid "Page %1$d of %2$d"
+msgstr "%1$d. oldal / %2$d"
+
+msgid "Next"
+msgstr "Következő"
+
+msgid "Last"
+msgstr "Utolsó"
+
+msgid "Are you sure? This operation modifies the WordPress options table and can break the website."
+msgstr "Biztos vagy benne? Ez a művelet módosítja a WordPress options táblát, és hibás használat esetén tönkreteheti a weboldalt."
+
+msgid "Save this option change?"
+msgstr "Biztosan mented ennek az optionnek a módosítását?"
+
+msgid "Saving..."
+msgstr "Mentés..."
+
+msgid "Saved."
+msgstr "Mentve."
+
+msgid "Saving failed."
+msgstr "A mentés sikertelen."
+
