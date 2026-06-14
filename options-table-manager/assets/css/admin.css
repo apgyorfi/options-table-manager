@@ -1,0 +1,172 @@
+.apgotm-wrap {
+	max-width: 1400px;
+}
+
+.apgotm-card {
+	margin: 16px 0;
+	padding: 16px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 8px;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.apgotm-search,
+.apgotm-add-form {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	align-items: center;
+}
+
+.apgotm-search input[type="search"] {
+	flex: 1;
+	min-width: 280px;
+	max-width: 520px;
+}
+
+.apgotm-add-form input[type="text"] {
+	min-width: 260px;
+}
+
+.apgotm-add-form textarea {
+	flex: 1;
+	min-width: 320px;
+	min-height: 70px;
+}
+
+.apgotm-table-wrap {
+	overflow-x: auto;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 8px;
+}
+
+.apgotm-table textarea {
+	width: 100%;
+	min-width: 360px;
+	min-height: 86px;
+	font-family: Consolas, Monaco, monospace;
+	font-size: 12px;
+}
+
+.apgotm-table code {
+	white-space: normal;
+	word-break: break-word;
+}
+
+.apgotm-danger {
+	font-weight: 600;
+	color: #b32d2e;
+}
+
+.apgotm-pagination {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	align-items: center;
+	margin: 18px 0;
+}
+
+.apgotm-disabled {
+	pointer-events: none;
+	opacity: 0.45;
+}
+
+.apgotm-delete-form {
+	display: inline-block;
+	margin-left: 8px;
+}
+
+.apgotm-row-form {
+	margin: 0;
+}
+
+.apgotm-row-status {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 22px;
+	height: 22px;
+	margin-left: 8px;
+	font-weight: 700;
+	vertical-align: middle;
+	border-radius: 50%;
+	opacity: 0;
+	transition: opacity 0.2s ease;
+}
+
+.apgotm-row-status.is-success {
+	opacity: 1;
+	color: #fff;
+	background: #00a32a;
+}
+
+.apgotm-row-status.is-error {
+	opacity: 1;
+	color: #fff;
+	background: #d63638;
+}
+
+.apgotm-save-row {
+	transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.apgotm-save-row.is-saving {
+	opacity: 0.75;
+}
+
+.apgotm-save-row.is-saved {
+	color: #fff !important;
+	background: #00a32a !important;
+	border-color: #008a20 !important;
+}
+
+@media (max-width: 782px) {
+	.apgotm-search,
+	.apgotm-add-form {
+		flex-direction: column;
+		align-items: stretch;
+	}
+
+	.apgotm-search input[type="search"],
+	.apgotm-add-form input[type="text"],
+	.apgotm-add-form textarea,
+	.apgotm-table textarea {
+		width: 100%;
+		min-width: 0;
+	}
+
+	.apgotm-table thead {
+		display: none;
+	}
+
+	.apgotm-table tr {
+		display: block;
+		padding: 12px;
+		border-bottom: 1px solid #dcdcde;
+	}
+
+	.apgotm-table td {
+		display: block;
+		width: 100%;
+		padding: 8px 0;
+		border: 0;
+	}
+
+	.apgotm-table td::before {
+		display: block;
+		margin-bottom: 4px;
+		font-weight: 700;
+		content: attr(data-label);
+	}
+
+	.apgotm-delete-form {
+		display: block;
+		margin: 8px 0 0;
+	}
+
+	.apgotm-row-status {
+		margin: 8px 0 0;
+	}
+}

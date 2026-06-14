@@ -2,9 +2,9 @@
 Contributors: apgyorfi
 Tags: options, admin, database, tools
 Requires at least: 6.0
-Tested up to: 6.9
+Tested up to: 7.0
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -24,6 +24,7 @@ This plugin is intended for advanced users. Wrong changes to wp_options can brea
 * First, previous, next and last pagination buttons.
 * Optional display of all rows on one page.
 * Add single options without exposing the autoload field.
+* Sanitized plain-text option editing for safer admin-side updates.
 * Row-by-row AJAX save buttons without full page reload.
 * Row-by-row delete buttons.
 * Confirmation prompts before destructive or modifying actions.
@@ -41,6 +42,11 @@ This plugin is intended for advanced users. Wrong changes to wp_options can brea
 Yes. This plugin edits wp_options values directly. Only change options you understand.
 
 == Changelog ==
+
+= 1.1.0 =
+* Moved admin CSS and JavaScript to properly enqueued asset files.
+* Replaced short internal prefixes with a unique `apgotm` prefix and namespace-based structure.
+* Hardened request handling, validation, sanitization, escaping, and redirects for WordPress.org review readiness.
 
 = 1.0.0 =
 * Initial public release.
